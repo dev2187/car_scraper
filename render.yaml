@@ -1,0 +1,22 @@
+# Deploy without Docker: use Runtime "Node" in the dashboard.
+services:
+  - type: cron
+    name: auto-car-scraper
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    schedule: "0 */6 * * *"  # Every 6 hours
+    envVars:
+      - key: POSTAL_CODE
+        sync: false
+      - key: PROVINCE
+        sync: false
+      - key: CITY
+        sync: false
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: TELEGRAM_CHAT_ID
+        sync: false
+      - key: REDIS_URL
+        sync: false

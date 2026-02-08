@@ -1,0 +1,29 @@
+{
+  "name": "auto-car-scrapping",
+  "version": "1.0.0",
+  "description": "Automation system to monitor autotrader.ca for Tesla Model S/X listings",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test-connection.js",
+    "test:scraper": "node test-scraper.js",
+    "test:redis": "node test-redis-debug.js",
+    "fix:redis": "node fix-redis-url.js"
+  },
+  "keywords": [
+    "scraper",
+    "autotrader",
+    "tesla",
+    "puppeteer"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "puppeteer": "^21.5.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "redis": "^4.6.10",
+    "node-telegram-bot-api": "^0.64.0",
+    "dotenv": "^16.3.1"
+  }
+}
